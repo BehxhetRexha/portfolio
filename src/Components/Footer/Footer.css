@@ -1,0 +1,90 @@
+.contact-form {
+  width: 40%;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Montserrat", sans-serif;
+}
+
+.contact-form label {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #5c5b5b;
+  display: block;
+  margin-bottom: 5px;
+}
+.text h2 {
+  font-size: 40px;
+}
+.text h2,
+.text span {
+  color: white;
+  font-weight: bold;
+  font-family: "Montserrat", sans-serif;
+}
+
+.text {
+  text-align: center;
+  position: relative;
+  color: #5c5b5b;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 20%;
+  background-color: red;
+  color: white;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #005a8c;
+}
+
+.success-message {
+  color: red;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .contact-form {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 0.9rem;
+  }
+
+  .contact-form button {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .contact-container {
+    padding: 10px;
+  }
+}
