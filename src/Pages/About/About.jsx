@@ -23,7 +23,7 @@ function About() {
               together.
             </p>
             <a
-              href={`${import.meta.env.BASE_URL}Behxhet%20Rexha.pdf`}
+              href={`${import.meta.env.BASE_URL}Behxhet%20Rexha%20CV.pdf`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn"
